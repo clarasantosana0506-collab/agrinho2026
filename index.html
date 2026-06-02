@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - 1º Ano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌱 Projeto Agrinho 2026 🌱</h1>
+        <p>Agro forte, futuro sustentável!</p>
+    </header>
+
+    <main>
+        <section id="tema">
+            <h2>Sobre o Tema</h2>
+            <p>O Agrinho 2026 ensina como cuidar da natureza e produzir alimentos de forma sustentável.</p>
+        </section>
+
+        <section id="acoes">
+            <h2>Como Ajudar o Planeta</h2>
+            <ul>
+                <li>🌳 Plantar árvores</li>
+                <li>💧 Economizar água</li>
+                <li>♻️ Reciclar o lixo</li>
+                <li>🐝 Proteger os animais</li>
+            </ul>
+            <div class="imagens">
+                <img src="imagens/planta.png" alt="Planta">
+                <img src="imagens/reciclar.png" alt="Reciclar">
+                <img src="imagens/animal.png" alt="Animal">
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2>🎮 Quiz Divertido</h2>
+            <p>Escolha a resposta certa para ganhar pontos!</p>
+            <p>O que ajuda o planeta?</p>
+            <button onclick="resposta('certa')">Plantar árvores 🌳</button>
+            <button onclick="resposta('errada')">Queimar lixo 🔥</button>
+            <button onclick="resposta('errada')">Jogar água no chão 💦</button>
+            <p id="resultado"></p>
+            <p id="pontuacao">Pontuação: 0</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Agrinho - 1º Ano</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
